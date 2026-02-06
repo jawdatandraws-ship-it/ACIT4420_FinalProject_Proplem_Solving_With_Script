@@ -1,0 +1,2 @@
+[console_scripts]
+jawdat-courier = jawdat_CourierOptimizer.jawdat_cli:jawdat_main_cli

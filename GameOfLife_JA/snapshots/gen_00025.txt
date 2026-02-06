@@ -1,0 +1,8 @@
+title: Glider
+size: 20x40
+# generation: 25
+8,7
+8,9
+9,8
+9,9
+10,8

@@ -1,0 +1,2 @@
+customer,latitude,longitude,priority,weight_kg,reject_reason
+Bad Customer,59.9,10.7,URGENT,1.0,bad_priority

@@ -1,0 +1,6 @@
+{'event': 'logger_initialized', 'log_path': '/Users/andraous/Desktop/ACIT4420_FinalProject/jawdat_CourierOptimizer/outputs_bad/run.log'}
+{'event': 'rejected_row', 'reason': 'bad_priority', 'row': {'customer': 'Bad Customer', 'latitude': '59.9', 'longitude': '10.7', 'priority': 'URGENT', 'weight_kg': '1.0'}}
+{'event': 'rows_loaded', 'valid': 10}
+{'event': 'start', 'func': 'jawdat_optimize_route', 'ts': 1763854403.761367}
+{'event': 'optimization_done', 'total_km': 18.67489963067019, 'total_h': 0.37349799261340383, 'total_cost': 74.69959852268076, 'total_co2': 2240.9879556804226}
+{'event': 'end', 'func': 'jawdat_optimize_route', 'ts': 1763854403.761715, 'elapsed': 0.0003478527069091797}

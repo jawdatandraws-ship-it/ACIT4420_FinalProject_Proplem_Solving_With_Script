@@ -1,0 +1,12 @@
+customer,latitude,longitude,priority,weight_kg
+Bad Customer,59.9,10.7,URGENT,1.0
+Ali,59.9200,10.7600,High,2.5
+Bablo,59.9150,10.7400,Medium,1.0
+Charl,59.9300,10.7000,Low,0.8
+Sami,59.9400,10.7200,High,3.0
+Rami,59.9100,10.7500,Medium,1.2
+Nora,59.9250,10.7550,High,2.1
+Layla,59.9350,10.7450,Low,0.9
+Hadi,59.9450,10.7350,Medium,1.7
+Tala,59.9050,10.7650,High,2.8
+Omar,59.9500,10.7100,Low,0.6

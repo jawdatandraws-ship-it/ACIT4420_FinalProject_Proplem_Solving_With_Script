@@ -1,0 +1,1 @@
+python jawdat_main.py --input data/deliveries.csv --depot-lat 59.9139 --depot-lon 10.7522 --mode car --objective time --outdir outputs

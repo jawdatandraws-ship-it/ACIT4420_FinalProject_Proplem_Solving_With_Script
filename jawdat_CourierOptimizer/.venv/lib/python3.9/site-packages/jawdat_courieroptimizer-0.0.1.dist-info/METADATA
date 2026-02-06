@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: jawdat-CourierOptimizer
+Version: 0.0.1
+Summary: Simple courier optimizer (jawdat_)
+Requires-Python: >=3.8

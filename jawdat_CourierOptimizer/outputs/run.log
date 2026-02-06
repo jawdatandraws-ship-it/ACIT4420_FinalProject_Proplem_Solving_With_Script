@@ -1,0 +1,33 @@
+{'event': 'logger_initialized', 'log_path': '/Users/andraous/Desktop/ACIT4420_FinalProject/jawdat_CourierOptimizer/outputs/run.log'}
+{'event': 'rows_loaded', 'valid': 10}
+{'event': 'start', 'func': 'jawdat_optimize_route', 'ts': 1763843057.508613}
+{'event': 'logger_initialized', 'log_path': '/Users/andraous/Desktop/ACIT4420_FinalProject/jawdat_CourierOptimizer/outputs/run.log'}
+{'event': 'rows_loaded', 'valid': 10}
+{'event': 'start', 'func': 'jawdat_optimize_route', 'ts': 1763843336.462304}
+{'event': 'optimization_done', 'total_km': 18.67489963067019, 'total_h': 0.37349799261340383, 'total_cost': 74.69959852268076, 'total_co2': 2240.9879556804226}
+{'event': 'end', 'func': 'jawdat_optimize_route', 'ts': 1763843336.4629388, 'elapsed': 0.0006346702575683594}
+{'event': 'logger_initialized', 'log_path': '/Users/andraous/Desktop/ACIT4420_FinalProject/jawdat_CourierOptimizer/outputs/run.log'}
+{'event': 'rows_loaded', 'valid': 10}
+{'event': 'start', 'func': 'jawdat_optimize_route', 'ts': 1763843419.733631}
+{'event': 'optimization_done', 'total_km': 18.67489963067019, 'total_h': 0.37349799261340383, 'total_cost': 74.69959852268076, 'total_co2': 2240.9879556804226}
+{'event': 'end', 'func': 'jawdat_optimize_route', 'ts': 1763843419.734287, 'elapsed': 0.0006561279296875}
+{'event': 'logger_initialized', 'log_path': '/Users/andraous/Desktop/ACIT4420_FinalProject/jawdat_CourierOptimizer/outputs/run.log'}
+{'event': 'rows_loaded', 'valid': 10}
+{'event': 'start', 'func': 'jawdat_optimize_route', 'ts': 1763846952.740802}
+{'event': 'optimization_done', 'total_km': 18.67489963067019, 'total_h': 0.37349799261340383, 'total_cost': 74.69959852268076, 'total_co2': 2240.9879556804226}
+{'event': 'end', 'func': 'jawdat_optimize_route', 'ts': 1763846952.7417521, 'elapsed': 0.0009500980377197266}
+{'event': 'logger_initialized', 'log_path': '/Users/andraous/Desktop/ACIT4420_FinalProject/jawdat_CourierOptimizer/outputs/run.log'}
+{'event': 'rows_loaded', 'valid': 10}
+{'event': 'start', 'func': 'jawdat_optimize_route', 'ts': 1763854531.267903}
+{'event': 'optimization_done', 'total_km': 18.67489963067019, 'total_h': 0.37349799261340383, 'total_cost': 74.69959852268076, 'total_co2': 2240.9879556804226}
+{'event': 'end', 'func': 'jawdat_optimize_route', 'ts': 1763854531.269509, 'elapsed': 0.001605987548828125}
+{'event': 'logger_initialized', 'log_path': '/Users/andraous/Desktop/ACIT4420_FinalProject/jawdat_CourierOptimizer/outputs/run.log'}
+{'event': 'rows_loaded', 'valid': 10}
+{'event': 'start', 'func': 'jawdat_optimize_route', 'ts': 1763955183.599564}
+{'event': 'optimization_done', 'total_km': 18.67489963067019, 'total_h': 0.37349799261340383, 'total_cost': 74.69959852268076, 'total_co2': 2240.9879556804226}
+{'event': 'end', 'func': 'jawdat_optimize_route', 'ts': 1763955183.6009789, 'elapsed': 0.0014147758483886719}
+{'event': 'logger_initialized', 'log_path': '/Users/andraous/Desktop/ACIT4420_FinalProject/jawdat_CourierOptimizer/outputs/run.log'}
+{'event': 'rows_loaded', 'valid': 10}
+{'event': 'start', 'func': 'jawdat_optimize_route', 'ts': 1764097978.633057}
+{'event': 'optimization_done', 'total_km': 18.67489963067019, 'total_h': 0.37349799261340383, 'total_cost': 74.69959852268076, 'total_co2': 2240.9879556804226}
+{'event': 'end', 'func': 'jawdat_optimize_route', 'ts': 1764097978.633767, 'elapsed': 0.0007097721099853516}

@@ -1,0 +1,90 @@
+ACIT4420_FinalProject
+├── ACIT4420_FinalProject_SpecialAddons_v2
+│   ├── CourierOptimizer
+│   │   ├── strategies
+│   │   │   ├── __init__.py
+│   │   │   ├── greedy.py
+│   │   │   ├── sim_anneal.py
+│   │   │   └── two_opt.py
+│   │   ├── __init__.py
+│   │   ├── ascii_map.py
+│   │   ├── cli.py
+│   │   ├── io_utils.py
+│   │   ├── modes.py
+│   │   ├── optimize.py
+│   │   ├── optimize.py.bak
+│   │   ├── strategy_loader.py
+│   │   ├── utils.py
+│   │   └── validators.py
+│   ├── data
+│   │   ├── deliveries.csv
+│   │   └── uploaded_temp.csv
+│   ├── out
+│   │   ├── route.csv
+│   │   ├── route_map.txt
+│   │   └── run.log
+│   ├── out_pareto
+│   │   ├── pareto.csv
+│   │   ├── route.csv
+│   │   ├── route_map.txt
+│   │   └── run.log
+│   ├── out_pareto_sa
+│   │   ├── pareto.csv
+│   │   ├── route.csv
+│   │   └── run.log
+│   ├── out_streamlit
+│   │   ├── pareto.csv
+│   │   ├── route.csv
+│   │   ├── route_map.txt
+│   │   ├── run.log
+│   │   └── uploaded.csv
+│   ├── out_streamlit_bicycle
+│   │   ├── pareto.csv
+│   │   ├── route.csv
+│   │   └── run.log
+│   ├── out_streamlit_car
+│   │   ├── pareto.csv
+│   │   ├── route.csv
+│   │   └── run.log
+│   ├── out_streamlit_walking
+│   │   ├── pareto.csv
+│   │   ├── route.csv
+│   │   └── run.log
+│   ├── scripts
+│   │   └── plot_pareto.py
+│   ├── tests
+│   │   └── test_optimizer.py
+│   ├── .DS_Store
+│   ├── pytest.ini
+│   ├── README.md
+│   ├── requirements-optional.txt
+│   └── streamlit_app.py
+├── GameOfLife_JA
+│   ├── patterns
+│   │   ├── glider.txt
+│   │   └── test_pattern.txt
+│   ├── ja_board.py
+│   ├── ja_errors.py
+│   ├── ja_main.py
+│   ├── ja_meta.py
+│   ├── ja_rules.py
+│   ├── ja_test_project.py
+│   ├── README.md
+│   └── REPORT.md
+├── GameOfLife_JA_Project
+│   ├── patterns
+│   │   ├── glider.txt
+│   │   └── test_pattern.txt
+│   ├── ja_board.py
+│   ├── ja_errors.py
+│   ├── ja_main.py
+│   ├── ja_meta.py
+│   ├── ja_rules.py
+│   ├── ja_test_project.py
+│   ├── README.md
+│   └── REPORT.md
+├── .DS_Store
+├── ACIT4420_FinalProject_SpecialAddons_v2.zip
+├── GameOfLife_JA_Project.zip
+├── PROJECT_TREE.txt
+└── sim.log
